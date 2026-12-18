@@ -26,7 +26,7 @@ function view() {
   const out = $("#results");
   if (mode === "#history") {
     const price = offers.find((r) => r.shop === "arc" && r.sku === "DU2").price;
-    const series = [...snapshots, ["Dec 16", price]];
+    const series = [...snapshots, ["Dec 18", price]];
     const low = Math.min(...series.map((p) => p[1]));
     const x = (i) => 48 + 69 * i,
       y = (p) => 35 + (820 - p) * 0.71;
@@ -43,7 +43,7 @@ function view() {
          i,
        ) => `<circle cx="${x(i)}" cy="${y(p)}" r="5" fill="#d1fa63" stroke="#141616" stroke-width="2"><title>${d} · $${p}</title></circle>
    ${[0, 2, 4, 7, 9].includes(i) ? `<text x="${x(i)}" y="303" text-anchor="middle">${d}</text>` : ""}
-   ${[5, 7, 9].includes(i) ? `<text class="label" x="${x(i)}" y="${y(p) - 15}" text-anchor="middle">$${p}</text>` : ""}`,
+   ${[5, 7, 9].includes(i) ? `<text class="label" x="${x(i)+(i===9?23:0)}" y="${y(p) - 15}" text-anchor="middle">$${p}</text>` : ""}`,
      )
      .join("")}
   </svg>
