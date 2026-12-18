@@ -1,0 +1,191 @@
+[
+  {
+    "shop": "volt",
+    "sku": "DU2",
+    "name": "RTX 5070 Duo",
+    "spec": "12 GB GDDR7 · 264 mm",
+    "price": 599
+  },
+  {
+    "shop": "volt",
+    "sku": "AX3",
+    "name": "RTX 5070 Apex",
+    "spec": "12 GB GDDR7 · 328 mm",
+    "price": 639
+  },
+  {
+    "shop": "volt",
+    "sku": "ICE",
+    "name": "RTX 5070 Ice",
+    "spec": "12 GB GDDR7 · 282 mm",
+    "price": 629
+  },
+  {
+    "shop": "volt",
+    "sku": "R76",
+    "name": "Ryzen 5 7600",
+    "spec": "AM5 · Cooler included",
+    "price": 209
+  },
+  {
+    "shop": "volt",
+    "sku": "B65",
+    "name": "B650 Core",
+    "spec": "AM5 · DDR5 · ATX",
+    "price": 169
+  },
+  {
+    "shop": "volt",
+    "sku": "D32",
+    "name": "Vector 32 GB",
+    "spec": "DDR5 · 2 × 16 GB",
+    "price": 109
+  },
+  {
+    "shop": "volt",
+    "sku": "N20",
+    "name": "Stride 2 TB",
+    "spec": "M.2 · PCIe 4.0",
+    "price": 119
+  },
+  {
+    "shop": "volt",
+    "sku": "P75",
+    "name": "Ion 750 W",
+    "spec": "ATX 3.1 · 80 Plus Gold",
+    "price": 109
+  },
+  {
+    "shop": "volt",
+    "sku": "M30",
+    "name": "Mesh 300",
+    "spec": "ATX · GPU up to 310 mm",
+    "price": 129
+  },
+  {
+    "shop": "form",
+    "sku": "ICE",
+    "name": "RTX 5070 Ice",
+    "spec": "12 GB GDDR7 · 282 mm",
+    "price": 649
+  },
+  {
+    "shop": "form",
+    "sku": "DU2",
+    "name": "RTX 5070 Duo",
+    "spec": "12 GB GDDR7 · 264 mm",
+    "price": 579
+  },
+  {
+    "shop": "form",
+    "sku": "AX3",
+    "name": "RTX 5070 Apex",
+    "spec": "12 GB GDDR7 · 328 mm",
+    "price": 669
+  },
+  {
+    "shop": "form",
+    "sku": "R76",
+    "name": "Ryzen 5 7600",
+    "spec": "AM5 · Cooler included",
+    "price": 219
+  },
+  {
+    "shop": "form",
+    "sku": "B65",
+    "name": "B650 Core",
+    "spec": "AM5 · DDR5 · ATX",
+    "price": 159
+  },
+  {
+    "shop": "form",
+    "sku": "D32",
+    "name": "Vector 32 GB",
+    "spec": "DDR5 · 2 × 16 GB",
+    "price": 99
+  },
+  {
+    "shop": "form",
+    "sku": "N20",
+    "name": "Stride 2 TB",
+    "spec": "M.2 · PCIe 4.0",
+    "price": 125
+  },
+  {
+    "shop": "form",
+    "sku": "P75",
+    "name": "Ion 750 W",
+    "spec": "ATX 3.1 · 80 Plus Gold",
+    "price": 119
+  },
+  {
+    "shop": "form",
+    "sku": "M30",
+    "name": "Mesh 300",
+    "spec": "ATX · GPU up to 310 mm",
+    "price": 139
+  },
+  {
+    "shop": "arc",
+    "sku": "DU2",
+    "name": "RTX 5070 Duo",
+    "spec": "12 GB GDDR7 · 264 mm",
+    "price": 559
+  },
+  {
+    "shop": "arc",
+    "sku": "ICE",
+    "name": "RTX 5070 Ice",
+    "spec": "12 GB GDDR7 · 282 mm",
+    "price": 599
+  },
+  {
+    "shop": "arc",
+    "sku": "AX3",
+    "name": "RTX 5070 Apex",
+    "spec": "12 GB GDDR7 · 328 mm",
+    "price": 619
+  },
+  {
+    "shop": "arc",
+    "sku": "R76",
+    "name": "Ryzen 5 7600",
+    "spec": "AM5 · Cooler included",
+    "price": 199
+  },
+  {
+    "shop": "arc",
+    "sku": "B65",
+    "name": "B650 Core",
+    "spec": "AM5 · DDR5 · ATX",
+    "price": 179
+  },
+  {
+    "shop": "arc",
+    "sku": "D32",
+    "name": "Vector 32 GB",
+    "spec": "DDR5 · 2 × 16 GB",
+    "price": 119
+  },
+  {
+    "shop": "arc",
+    "sku": "N20",
+    "name": "Stride 2 TB",
+    "spec": "M.2 · PCIe 4.0",
+    "price": 99
+  },
+  {
+    "shop": "arc",
+    "sku": "P75",
+    "name": "Ion 750 W",
+    "spec": "ATX 3.1 · 80 Plus Gold",
+    "price": 99
+  },
+  {
+    "shop": "arc",
+    "sku": "M30",
+    "name": "Mesh 300",
+    "spec": "ATX · GPU up to 310 mm",
+    "price": 119
+  }
+]
