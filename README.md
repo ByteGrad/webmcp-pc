@@ -2,7 +2,7 @@
 
 [Open Rig Index](https://bytegrad.github.io/webmcp-pc/) · [Codex prompts](prompts.md) · [WebMCP guide](https://developer.chrome.com/docs/ai/webmcp) · [Bright Data CLI](https://docs.brightdata.com/products/cli/commands)
 
-Compare a fixed seven-part PC under $1,500 using two sources. One switches between the stores' actual search handlers. The other reads a checked snapshot from Bright Data Scraper Studio. This is a controlled example with ByteGrad training stores, original AI-generated hardware illustrations, authored prices and no checkout. Do not use the numbers as shopping advice.
+Compare a fixed seven-part PC under $1,500 using two sources. One switches between the stores' actual search handlers. The other reads a snapshot collected with [Bright Data Scraper Studio](https://brightdata.com/products/web-scraper/studio) (sponsored). This is a controlled example with ByteGrad training stores, original AI-generated hardware illustrations, authored prices and no checkout. Do not use the numbers as shopping advice.
 
 ## Try it
 1. [Volt](https://bytegrad.github.io/webmcp-pc/volt/) exposes the full catalog. Click Tools and run the 5070 search. The 264 mm Duo fits the selected case, the 328 mm Apex exceeds its 310 mm clearance.
